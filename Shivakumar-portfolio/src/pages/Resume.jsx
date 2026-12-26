@@ -32,26 +32,26 @@ export default function Resume() {
           transition={{ delay: 0.3 }}
           style={{ color: "#aaa", marginBottom: 25 }}
         >
-          A quick glance at my journey.
+          {/* A quick glance at my journey. */}
         </motion.p>
 
         {/* Profile Header */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4 }}
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "flex-start",
-            flexWrap: "wrap",
-            gap: 20,
-            background: "rgba(255,255,255,0.03)",
-            padding: "24px 20px",
-            borderRadius: 12,
-          }}
+          // initial={{ opacity: 0, y: 20 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ delay: 0.4 }}
+          // style={{
+          //   display: "flex",
+          //   justifyContent: "space-between",
+          //   alignItems: "flex-start",
+          //   flexWrap: "wrap",
+          //   gap: 20,
+          //   background: "rgba(255,255,255,0.03)",
+          //   padding: "24px 20px",
+          //   borderRadius: 12,
+          // }}
         >
-          <div>
+          {/* <div>
             <h3 style={{ fontSize: 24, color: "#00b4ff", marginBottom: 4 }}>
               👨‍💻 NEELA SHIVA KUMAR
             </h3>
@@ -64,47 +64,47 @@ export default function Resume() {
             <p style={{ margin: "4px 0", fontSize: 14, color: "#aaa" }}>
               ✉️ neelashivakumar524@gmail.com | 📞 +91 7702710299
             </p>
-          </div>
+          </div> */}
 
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            style={{
-              background: "linear-gradient(135deg, #00b4ff44, #0b0b0b)",
-              borderRadius: 12,
-              padding: "14px 20px",
-              border: "1px solid rgba(255,255,255,0.1)",
-              maxWidth: 560,
-              fontSize: 14,
-              lineHeight: 1.6,
-            }}
+            // whileHover={{ scale: 1.05 }}
+            // style={{
+            //   background: "linear-gradient(135deg, #00b4ff44, #0b0b0b)",
+            //   borderRadius: 12,
+            //   padding: "14px 20px",
+            //   border: "1px solid rgba(255,255,255,0.1)",
+            //   maxWidth: 560,
+            //   fontSize: 14,
+            //   lineHeight: 1.6,
+            // }}
           >
-            <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
+            {/* <strong style={{ color: "#00b4ff" }}>Professional Summary:</strong>
             <p style={{ marginTop: 6, color: "#ccc" }}>
               3rd-year B.Tech IT student with skills like AI, Full Stack Development.
               Skilled in Python, HTML, CSS, JS, Django. Passionate about
               building impactful AI systems and seeking opportunities to contribute to
               real-world AI projects.
-            </p>
+            </p> */}
           </motion.div>
         </motion.div>
 
         {/* Education Section with Border Box */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.6 }}
-          style={{
-            marginTop: 40,
-            border: "1px solid rgba(255,255,255,0.1)",
-            borderRadius: 12,
-            padding: "20px 24px",
-            background: "rgba(255,255,255,0.03)",
-          }}
+          // initial={{ opacity: 0, y: 20 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ delay: 0.6 }}
+          // style={{
+          //   marginTop: 40,
+          //   border: "1px solid rgba(255,255,255,0.1)",
+          //   borderRadius: 12,
+          //   padding: "20px 24px",
+          //   background: "rgba(255,255,255,0.03)",
+          // }}
         >
-          <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>
+          {/* <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>
             🎓 Education
-          </h4>
-          <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
+          </h4> */}
+          {/* <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>
               <strong>B.Tech in Information Technology</strong> — MECS(Matrusri Engineering College),
               Hyderabad, 2023–2027 <br />
@@ -120,33 +120,33 @@ export default function Resume() {
               <br />
               <span style={{ color: "#aaa" }}>Percentage: 100%</span>
             </li>
-          </ul>
+          </ul> */}
         </motion.div>
 
         {/* Projects */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.8 }}
-          style={{ marginTop: 40 }}
+          // initial={{ opacity: 0, y: 20 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ delay: 0.8 }}
+          // style={{ marginTop: 40 }}
         >
-          <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>💼 Projects</h4>
+          {/* <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>💼 Projects</h4>
           <ul style={{ listStyle: "none", padding: 0, margin: 0, lineHeight: 1.8 }}>
             <li>1️⃣ KrishiAI: AI-based agricultural solution for Meghalaya state</li>
             <li>2️⃣ Simple Portfolio Website</li>
             <li>3️⃣ TravelMate: Django Project</li>
 
-          </ul>
+          </ul> */}
         </motion.div>
 
         {/* Skills */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1 }}
-          style={{ marginTop: 40 }}
+          // initial={{ opacity: 0, y: 20 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ delay: 1 }}
+          // style={{ marginTop: 40 }}
         >
-          <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>⚙️ Skills</h4>
+          {/* <h4 style={{ fontSize: 20, color: "#00b4ff", marginBottom: 12 }}>⚙️ Skills</h4>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             {[
               "Python",
@@ -171,23 +171,23 @@ export default function Resume() {
                 {skill}
               </motion.span>
             ))}
-          </div>
+          </div> */}
         </motion.div>
         <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.4 }}
-          style={{
-            display: "flex",
-            justifyContent: "center",
-            gap: 30,
-            marginTop: 40,
-          }}
+          // initial={{ opacity: 0, y: 10 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ delay: 1.4 }}
+          // style={{
+          //   display: "flex",
+          //   justifyContent: "center",
+          //   gap: 30,
+          //   marginTop: 40,
+          // }}
         >
           {[
-            { name: "🏆 Hackerrank", link: "https://www.hackerrank.com/profile/neelashivakumar1/" },
-            { name: "💻 GitHub", link: "https://github.com/shivakumar-28" },
-            { name: "💼 LinkedIn", link: "https://www.linkedin.com/in/neela-shivakumar-1b773a305" },
+            // { name: "🏆 Hackerrank", link: "https://www.hackerrank.com/profile/neelashivakumar1/" },
+            // { name: "💻 GitHub", link: "https://github.com/shivakumar-28" },
+            // { name: "💼 LinkedIn", link: "https://www.linkedin.com/in/neela-shivakumar-1b773a305" },
           ].map((site) => (
             <motion.a
               key={site.name}

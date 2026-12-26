@@ -116,6 +116,20 @@ const CERTS = {
       img: "/certs/shadowfox.png",
       link: "/certs/shadowfox.png",
     },
+    {
+      title: "AI-ML Internship",
+      org: "Blackbucks",
+      date: "2026",
+      img: "/certs/crt.png",
+      link: "/certs/crt.png",
+    },
+    {
+      title: "LLM Engineering",
+      org: "Udemy",
+      date: "2026",
+      img: "/certs/llm.png",
+      link: "/certs/llm.png",
+    }
   ],
   other: [
 

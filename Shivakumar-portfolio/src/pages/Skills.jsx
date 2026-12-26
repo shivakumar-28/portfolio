@@ -14,10 +14,10 @@ const SKILLS = [
 
 const ROWS = [
   [
-    { title: "Programming Languages", items: ["Python", "C"] },
+    { title: "Programming Languages", items: ["Python", "C", "SQL"] },
     { title: "Web Technologies and Frameworks", items: ["HTML", "CSS", "JavaScript", "React", "Django"] },
-    { title: "Databases & Tools", items: ["SQLite"] },
-    { title: "AI & Concepts", items: ["LLM Engineering(pursuing)"] },
+    { title: "Databases & Tools", items: ["SQLite", "MySQL"] },
+    { title: "AI & ML Concepts", items: ["GenAI", "LLM's", "Agents", "Scikit-learn"] },
   ],
   [
     {
